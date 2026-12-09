@@ -5,6 +5,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0001-two-sum/) | Easy |
+| [0014-longest-common-prefix](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0014-longest-common-prefix/) | Easy |
 | [0053-maximum-subarray](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0053-maximum-subarray/) | Medium |
 | [0066-plus-one](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0066-plus-one/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
@@ -85,6 +86,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0014-longest-common-prefix/) | Easy |
 | [0242-valid-anagram](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0344-reverse-string/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0387-first-unique-character-in-a-string/) | Easy |
@@ -92,4 +94,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0014-longest-common-prefix/) | Easy |
 <!---LeetCode Topics End-->
