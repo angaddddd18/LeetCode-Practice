@@ -11,6 +11,7 @@
 | [0049-group-anagrams](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0049-group-anagrams/) | Medium |
 | [0053-maximum-subarray](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0053-maximum-subarray/) | Medium |
 | [0066-plus-one](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0066-plus-one/) | Easy |
+| [0075-sort-colors](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0075-sort-colors/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0136-single-number](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0136-single-number/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
@@ -49,6 +50,7 @@
 | ------- | ------- |
 | [0015-3sum](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0015-3sum/) | Medium |
 | [0049-group-anagrams](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0049-group-anagrams/) | Medium |
+| [0075-sort-colors](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0075-sort-colors/) | Medium |
 | [0169-majority-element](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0242-valid-anagram/) | Easy |
@@ -91,6 +93,7 @@
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0015-3sum/) | Medium |
+| [0075-sort-colors](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0075-sort-colors/) | Medium |
 | [0125-valid-palindrome](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0125-valid-palindrome/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0283-move-zeroes](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0283-move-zeroes/) | Easy |
@@ -130,4 +133,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0011-container-with-most-water/) | Medium |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0075-sort-colors/) | Medium |
+## Bubble Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0075-sort-colors/) | Medium |
 <!---LeetCode Topics End-->
