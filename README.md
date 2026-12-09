@@ -82,6 +82,7 @@
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0125-valid-palindrome](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0125-valid-palindrome/) | Easy |
 | [0283-move-zeroes](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0344-reverse-string/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0349-intersection-of-two-arrays/) | Easy |
@@ -97,6 +98,7 @@
 | [0013-roman-to-integer](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0013-roman-to-integer/) | Easy |
 | [0014-longest-common-prefix](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0014-longest-common-prefix/) | Easy |
 | [0049-group-anagrams](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0049-group-anagrams/) | Medium |
+| [0125-valid-palindrome](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0125-valid-palindrome/) | Easy |
 | [0205-isomorphic-strings](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0205-isomorphic-strings/) | Easy |
 | [0242-valid-anagram](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0344-reverse-string/) | Easy |
