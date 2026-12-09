@@ -19,6 +19,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0977-squares-of-a-sorted-array](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -49,6 +50,7 @@
 | [0242-valid-anagram](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [0977-squares-of-a-sorted-array](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -86,6 +88,7 @@
 | [0283-move-zeroes](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0344-reverse-string/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [0977-squares-of-a-sorted-array](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
