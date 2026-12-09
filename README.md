@@ -26,6 +26,7 @@
 | [0242-valid-anagram](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [0387-first-unique-character-in-a-string](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0560-subarray-sum-equals-k/) | Medium |
 ## Dynamic Programming
@@ -55,6 +56,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0169-majority-element/) | Easy |
+| [0387-first-unique-character-in-a-string](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -85,4 +87,9 @@
 | ------- | ------- |
 | [0242-valid-anagram](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0344-reverse-string/) | Easy |
+| [0387-first-unique-character-in-a-string](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+## Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 <!---LeetCode Topics End-->
