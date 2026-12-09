@@ -11,6 +11,7 @@
 | [0169-majority-element](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0268-missing-number/) | Easy |
+| [0283-move-zeroes](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0283-move-zeroes/) | Easy |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -56,4 +57,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0268-missing-number](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0268-missing-number/) | Easy |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0283-move-zeroes](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0283-move-zeroes/) | Easy |
 <!---LeetCode Topics End-->
