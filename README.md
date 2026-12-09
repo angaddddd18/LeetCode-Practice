@@ -114,6 +114,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0013-roman-to-integer](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0013-roman-to-integer/) | Easy |
 | [0014-longest-common-prefix](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0014-longest-common-prefix/) | Easy |
+| [0020-valid-parentheses](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0020-valid-parentheses/) | Easy |
 | [0049-group-anagrams](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0049-group-anagrams/) | Medium |
 | [0125-valid-palindrome](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0125-valid-palindrome/) | Easy |
 | [0205-isomorphic-strings](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0205-isomorphic-strings/) | Easy |
@@ -147,9 +148,14 @@
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0020-valid-parentheses](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0020-valid-parentheses/) | Easy |
 | [0042-trapping-rain-water](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0042-trapping-rain-water/) | Hard |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0042-trapping-rain-water/) | Hard |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0020-valid-parentheses/) | Easy |
 <!---LeetCode Topics End-->
