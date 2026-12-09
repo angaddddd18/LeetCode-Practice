@@ -152,6 +152,7 @@
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0020-valid-parentheses/) | Easy |
 | [0042-trapping-rain-water](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0042-trapping-rain-water/) | Hard |
+| [0155-min-stack](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0155-min-stack/) | Medium |
 | [0232-implement-queue-using-stacks](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0682-baseball-game](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0682-baseball-game/) | Easy |
 ## Monotonic Stack
@@ -165,6 +166,7 @@
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0155-min-stack](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0155-min-stack/) | Medium |
 | [0232-implement-queue-using-stacks](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0232-implement-queue-using-stacks/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
