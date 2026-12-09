@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0001-two-sum/) | Easy |
 | [0011-container-with-most-water](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0011-container-with-most-water/) | Medium |
 | [0014-longest-common-prefix](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0014-longest-common-prefix/) | Easy |
+| [0015-3sum](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0015-3sum/) | Medium |
 | [0049-group-anagrams](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0049-group-anagrams/) | Medium |
 | [0053-maximum-subarray](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0053-maximum-subarray/) | Medium |
 | [0066-plus-one](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0066-plus-one/) | Easy |
@@ -46,6 +47,7 @@
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0015-3sum/) | Medium |
 | [0049-group-anagrams](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0049-group-anagrams/) | Medium |
 | [0169-majority-element](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0217-contains-duplicate/) | Easy |
@@ -88,6 +90,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0011-container-with-most-water/) | Medium |
+| [0015-3sum](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0015-3sum/) | Medium |
 | [0125-valid-palindrome](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0125-valid-palindrome/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0283-move-zeroes](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0283-move-zeroes/) | Easy |
