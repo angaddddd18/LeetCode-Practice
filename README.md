@@ -24,6 +24,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0682-baseball-game](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0682-baseball-game/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -152,6 +153,7 @@
 | [0020-valid-parentheses](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0020-valid-parentheses/) | Easy |
 | [0042-trapping-rain-water](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0042-trapping-rain-water/) | Hard |
 | [0232-implement-queue-using-stacks](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0232-implement-queue-using-stacks/) | Easy |
+| [0682-baseball-game](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0682-baseball-game/) | Easy |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -164,4 +166,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0232-implement-queue-using-stacks/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0682-baseball-game](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0682-baseball-game/) | Easy |
 <!---LeetCode Topics End-->
