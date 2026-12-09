@@ -24,6 +24,7 @@
 | [0001-two-sum](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0001-two-sum/) | Easy |
 | [0013-roman-to-integer](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0013-roman-to-integer/) | Easy |
 | [0169-majority-element](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0169-majority-element/) | Easy |
+| [0205-isomorphic-strings](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0205-isomorphic-strings/) | Easy |
 | [0217-contains-duplicate](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0268-missing-number/) | Easy |
@@ -90,6 +91,7 @@
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0013-roman-to-integer/) | Easy |
 | [0014-longest-common-prefix](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0014-longest-common-prefix/) | Easy |
+| [0205-isomorphic-strings](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0205-isomorphic-strings/) | Easy |
 | [0242-valid-anagram](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0344-reverse-string/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0387-first-unique-character-in-a-string/) | Easy |
