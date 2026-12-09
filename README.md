@@ -5,6 +5,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0001-two-sum/) | Easy |
+| [0053-maximum-subarray](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0053-maximum-subarray/) | Medium |
 | [0066-plus-one](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0066-plus-one/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0136-single-number](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0136-single-number/) | Easy |
@@ -26,6 +27,7 @@
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0053-maximum-subarray](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0053-maximum-subarray/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
@@ -42,6 +44,7 @@
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0053-maximum-subarray](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0053-maximum-subarray/) | Medium |
 | [0169-majority-element](https://github.com/angaddddd18/LeetCode-Practice/tree/main/0169-majority-element/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
